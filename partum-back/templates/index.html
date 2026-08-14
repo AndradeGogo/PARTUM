@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Partum — Apoio e Dignidade Obstétrica</title>
+
+<link rel="stylesheet" href="/partum-back/static/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+<!-- FUNDO DECORATIVO -->
+<div class="blur blur1"></div>
+<div class="blur blur2"></div>
+
+<!-- NAVBAR -->
+<header>
+
+<div class="logo">
+<div class="logo-icon">P</div>
+<h1>Partum</h1>
+</div>
+
+<nav>
+<a href="#missao">Missão</a>
+<a href="#relatos">Relatos</a>
+<a href="#direitos">Direitos</a>
+<a href="#faq">FAQ</a>
+
+<button class="btn-login" onclick="abrirModal('modalLogin')">
+Entrar
+</button>
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-content">
+
+<span class="tag">
+Espaço Seguro & Anônimo
+</span>
+
+<h2>
+Sua voz pode transformar o atendimento obstétrico.
+</h2>
+
+<p>
+Uma plataforma criada para acolher mulheres, informar direitos e combater situações de negligência e violência obstétrica através da informação e da conscientização.
+</p>
+
+<div class="botoes">
+
+<button class="btn-relato" onclick="abrirModal('modalDenuncia')">
+Fazer Relato
+</button>
+
+<button class="btn-direitos" onclick="scrollDireitos()">
+Conhecer Direitos
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MISSÃO -->
+<section class="missao" id="missao">
+
+<div class="container">
+
+<div class="missao-texto">
+
+<span class="section-tag">
+NOSSO PROPÓSITO
+</span>
+
+<h2>
+Por que o Partum existe?
+</h2>
+
+<p>
+O PARTUM nasceu da necessidade de dar voz às mulheres que sofreram experiências traumáticas durante o parto. Muitas situações de negligência permanecem invisíveis por falta de informação e acolhimento.
+</p>
+
+<p>
+Nosso objetivo é transformar relatos em conscientização, ajudando futuras mães a reconhecerem seus direitos e buscarem atendimento digno, seguro e humanizado.
+</p>
+
+</div>
+
+<div class="estatisticas">
+
+<div class="stat-item">
+<h3 class="contador" data-target="3200">0</h3>
+<p>Relatos recebidos</p>
+</div>
+
+<div class="stat-item">
+<h3 class="contador" data-target="150">0</h3>
+<p>Instituições mapeadas</p>
+</div>
+
+<div class="stat-item">
+<h3 class="contador" data-target="5000">0</h3>
+<p>Mulheres impactadas</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RELATOS -->
+<section class="relatos" id="relatos">
+
+<div class="titulo-section">
+<span class="section-tag">RELATOS</span>
+<h2>Histórias reais de mulheres</h2>
+</div>
+
+<div class="cards-relatos">
+
+<div class="relato-card">
+
+<div class="perfil">
+<div class="avatar">A</div>
+
+<div>
+<h4>Anônimo</h4>
+<span>Campinas - SP</span>
+</div>
+</div>
+
+<p>
+“Fiquei horas pedindo ajuda enquanto sentia dores intensas. Só depois insistirem por mim recebi atendimento.”
+</p>
+
+</div>
+
+<div class="relato-card">
+
+<div class="perfil">
+<div class="avatar">M</div>
+
+<div>
+<h4>Anônimo</h4>
+<span>Curitiba - PR</span>
+</div>
+</div>
+
+<p>
+“Não explicaram os procedimentos realizados e eu me senti completamente insegura durante todo o parto.”
+</p>
+
+</div>
+
+<div class="relato-card">
+
+<div class="perfil">
+<div class="avatar">L</div>
+
+<div>
+<h4>Anônimo</h4>
+<span>São Paulo - SP</span>
+</div>
+</div>
+
+<p>
+“O acompanhante quase não pôde permanecer comigo, mesmo sendo um direito garantido por lei.”
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="processo">
+
+<div class="titulo-section">
+<span class="section-tag">COMO FUNCIONA</span>
+<h2>Como o Partum ajuda mulheres</h2>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="timeline-icon">
+<i data-lucide="file-pen-line"></i>
+</div>
+
+<h3>Relato</h3>
+
+<p>
+A mulher compartilha sua experiência de forma segura e acolhedora.
+</p>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-icon">
+<i data-lucide="shield-check"></i>
+</div>
+
+<h3>Informação</h3>
+
+<p>
+A plataforma orienta sobre direitos garantidos por lei.
+</p>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-icon">
+<i data-lucide="users"></i>
+</div>
+
+<h3>Conscientização</h3>
+
+<p>
+Os relatos ajudam outras mulheres a reconhecerem sinais de negligência.
+</p>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-icon">
+<i data-lucide="heart-handshake"></i>
+</div>
+
+<h3>Acolhimento</h3>
+
+<p>
+Criamos um espaço humano, seguro e respeitoso.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- DIREITOS -->
+<section class="direitos" id="direitos">
+
+<div class="titulo-section">
+<span class="section-tag">DIREITOS</span>
+<h2>Direitos fundamentais da gestante</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<i data-lucide="shield-check"></i>
+<h3>Direito à anestesia</h3>
+<p>
+A mulher tem direito ao alívio da dor quando houver indicação clínica adequada.
+</p>
+</div>
+
+<div class="card">
+<i data-lucide="users"></i>
+<h3>Acompanhante</h3>
+<p>
+Lei Federal nº 11.108/2005 garante acompanhante durante o parto.
+</p>
+</div>
+
+<div class="card">
+<i data-lucide="info"></i>
+<h3>Consentimento</h3>
+<p>
+Nenhum procedimento deve ser realizado sem autorização da paciente.
+</p>
+</div>
+
+<div class="card">
+<i data-lucide="baby"></i>
+<h3>Contato com o bebê</h3>
+<p>
+A mãe tem direito ao contato imediato com o recém-nascido.
+</p>
+</div>
+
+<div class="card">
+<i data-lucide="heart-pulse"></i>
+<h3>Atendimento humanizado</h3>
+<p>
+A paciente deve ser tratada com dignidade, respeito e cuidado.
+</p>
+</div>
+
+<div class="card">
+<i data-lucide="lock"></i>
+<h3>Privacidade</h3>
+<p>
+Toda mulher deve ter sua privacidade preservada durante o atendimento.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+
+<div class="titulo-section">
+<span class="section-tag">FAQ</span>
+<h2>Perguntas frequentes</h2>
+</div>
+
+<div class="faq-container">
+
+<details>
+<summary>Meu relato é anônimo?</summary>
+
+<p>
+Sim. O Partum não exige informações pessoais públicas da usuária.
+</p>
+</details>
+
+<details>
+<summary>O que é violência obstétrica?</summary>
+
+<p>
+São práticas abusivas, humilhações, negligências ou procedimentos sem consentimento durante o parto.
+</p>
+</details>
+
+<details>
+<summary>Como os relatos ajudam outras mulheres?</summary>
+
+<p>
+Os relatos conscientizam futuras mães e ajudam a identificar padrões de negligência.
+</p>
+</details>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+
+<div class="cta-box">
+
+<h2>
+Você não está sozinha.
+</h2>
+
+<p>
+Buscar informação e compartilhar experiências também é uma forma de proteger outras mulheres.
+</p>
+
+<button class="btn-relato" onclick="abrirModal('modalDenuncia')">
+Compartilhar relato
+</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<h3>Partum</h3>
+
+<p>
+Tecnologia, acolhimento e conscientização a serviço da dignidade obstétrica.
+</p>
+
+<div class="footer-links">
+<a href="#">Privacidade</a>
+<a href="#">Termos</a>
+<a href="#">Contato</a>
+</div>
+
+</footer>
+
+<!-- CHAT -->
+<div class="chat-widget">
+
+<i data-lucide="message-circle"></i>
+
+</div>
+
+<!-- MODAL RELATO -->
+<div id="modalDenuncia" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="fecharModal('modalDenuncia')">
+&times;
+</span>
+
+<h3>Relatar experiência</h3>
+
+<form>
+
+<input type="text" placeholder="Cidade / Estado">
+
+<input type="date">
+
+<select>
+<option>Houve acesso à anestesia?</option>
+<option>Sim</option>
+<option>Não</option>
+<option>Foi negada</option>
+</select>
+
+<textarea rows="5" placeholder="Conte sua experiência..."></textarea>
+
+<button class="btn-relato">
+Enviar relato
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- MODAL LOGIN -->
+<div id="modalLogin" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="fecharModal('modalLogin')">
+&times;
+</span>
+
+<h3>Acessar conta</h3>
+
+<form>
+
+<input type="email" placeholder="Seu e-mail">
+
+<input type="password" placeholder="Sua senha">
+
+<button class="btn-relato">
+Entrar
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="/partum-back/static/style.js"></script>
+
+</body>
+</html>
