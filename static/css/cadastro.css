@@ -1,0 +1,62 @@
+/* =========================================================
+   MODAL CADASTRO
+========================================================= */
+
+.modal-cadastro .modal-content {
+    max-width: 470px;
+}
+
+
+/* =========================================================
+   PRIVACIDADE
+========================================================= */
+
+.auth-privacy {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    margin: 18px 0;
+
+    padding: 12px;
+
+    background: rgba(178, 75, 191, 0.06);
+
+    border-radius: 10px;
+}
+
+
+.auth-privacy svg {
+    flex-shrink: 0;
+
+    width: 19px;
+    height: 19px;
+
+    color: var(--primary);
+}
+
+
+.auth-privacy p {
+    color: var(--text-light);
+
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   VALIDAÇÃO
+========================================================= */
+
+.form-group input.input-erro {
+    border-color: #c94b4b;
+
+    box-shadow: 0 0 0 3px rgba(201, 75, 75, 0.08);
+}
+
+
+.form-group input.input-sucesso {
+    border-color: #4aa66a;
+
+    box-shadow: 0 0 0 3px rgba(74, 166, 106, 0.08);
+}

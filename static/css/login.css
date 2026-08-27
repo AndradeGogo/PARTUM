@@ -1,0 +1,152 @@
+/* =========================================================
+   MODAL LOGIN
+========================================================= */
+
+.modal-login .modal-content {
+    max-width: 450px;
+}
+
+
+/* =========================================================
+   CABEÇALHO
+========================================================= */
+
+.auth-header {
+    margin-bottom: 25px;
+}
+
+
+.auth-header h3 {
+    margin-top: 8px;
+
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+
+.auth-header p {
+    margin-top: 10px;
+
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   FORMULÁRIO
+========================================================= */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    outline: none;
+
+    background: var(--white);
+    color: var(--text);
+
+    transition: 0.25s ease;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 3px rgba(178, 75, 191, 0.1);
+}
+
+
+/* =========================================================
+   BOTÃO
+========================================================= */
+
+.auth-button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   TROCA LOGIN / CADASTRO
+========================================================= */
+
+.auth-switch {
+    margin-top: 22px;
+
+    text-align: center;
+
+    font-size: 13px;
+    color: var(--text-light);
+}
+
+
+.auth-switch button {
+    border: none;
+    background: none;
+
+    color: var(--primary);
+
+    font-weight: 600;
+
+    margin-left: 4px;
+}
+
+
+.auth-switch button:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   MENSAGENS
+========================================================= */
+
+.form-mensagem {
+    display: none;
+
+    margin-bottom: 15px;
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+}
+
+
+.form-mensagem.sucesso {
+    display: block;
+
+    background: #eaf8ef;
+    color: #267342;
+}
+
+
+.form-mensagem.erro {
+    display: block;
+
+    background: #fff0f0;
+    color: #a73535;
+}

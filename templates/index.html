@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partum — Apoio e Dignidade Obstétrica</title>
+
+    <!-- CSS LOCAL -->
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="stylesheet" href="../static/css/entrada.css">
+    <link rel="stylesheet" href="../static/css/login.css">
+    <link rel="stylesheet" href="../static/css/cadastro.css">
+    <link rel="stylesheet" href="../static/css/denuncia.css">
+    <link rel="stylesheet" href="../static/css/responsivo.css">
+
+    <!-- RECURSOS EXTERNOS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon">P</div>
+            <h1>Partum</h1>
+        </div>
+        <nav>
+            <a href="#missao">Missão</a>
+            <a href="#relatos">Relatos</a>
+            <a href="#direitos">Direitos</a>
+            <a href="#faq">FAQ</a>
+            <button type="button" class="btn-login" onclick="abrirModal('modalLogin')">Entrar</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">Espaço Seguro & Anônimo</span>
+            <h2>Sua voz pode transformar o atendimento obstétrico.</h2>
+            <p>Uma plataforma criada para acolher mulheres, informar direitos e combater situações de negligência e violência obstétrica através da informação e da conscientização.</p>
+            <div class="botoes">
+                <button type="button" class="btn-relato" onclick="abrirModal('modalDenuncia')">Fazer Relato</button>
+                <button type="button" class="btn-direitos" onclick="scrollDireitos()">Conhecer Direitos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSÃO -->
+    <section class="missao" id="missao">
+        <div class="container">
+            <div class="missao-texto">
+                <span class="section-tag">NOSSO PROPÓSITO</span>
+                <h2>Por que o Partum existe?</h2>
+                <p>O PARTUM nasceu da necessidade de dar voz às mulheres que sofreram experiências traumáticas durante o parto. Muitas situações de negligência permanecem invisíveis por falta de informação e acolhimento.</p>
+                <p>Nosso objetivo é transformar relatos em conscientização, ajudando futuras mães a reconhecerem seus direitos e buscarem atendimento digno, seguro e humanizado.</p>
+            </div>
+            <div class="estatisticas">
+                <div class="stat-item">
+                    <h3 class="contador" data-target="3200">0</h3>
+                    <p>Relatos recebidos</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="contador" data-target="150">0</h3>
+                    <p>Instituições mapeadas</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="contador" data-target="5000">0</h3>
+                    <p>Mulheres impactadas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELATOS -->
+    <section class="relatos" id="relatos">
+        <div class="titulo-section">
+            <span class="section-tag">RELATOS</span>
+            <h2>Histórias reais de mulheres</h2>
+        </div>
+        <div class="cards-relatos">
+            <div class="relato-card">
+                <div class="perfil">
+                    <div class="avatar">A</div>
+                    <div>
+                        <h4>Anônimo</h4>
+                        <span>Campinas - SP</span>
+                    </div>
+                </div>
+                <p>“Fiquei horas pedindo ajuda enquanto sentia dores intensas. Só depois de insistirem por mim recebi atendimento.”</p>
+            </div>
+            <div class="relato-card">
+                <div class="perfil">
+                    <div class="avatar">M</div>
+                    <div>
+                        <h4>Anônimo</h4>
+                        <span>Curitiba - PR</span>
+                    </div>
+                </div>
+                <p>“Não explicaram os procedimentos realizados e eu me senti completamente insegura durante todo o parto.”</p>
+            </div>
+            <div class="relato-card">
+                <div class="perfil">
+                    <div class="avatar">L</div>
+                    <div>
+                        <h4>Anônimo</h4>
+                        <span>São Paulo - SP</span>
+                    </div>
+                </div>
+                <p>“O acompanhante quase não pôde permanecer comigo, mesmo sendo um direito garantido por lei.”</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="processo">
+        <div class="titulo-section">
+            <span class="section-tag">COMO FUNCIONA</span>
+            <h2>Como o Partum ajuda mulheres</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-icon"><i data-lucide="file-pen-line"></i></div>
+                <h3>Relato</h3>
+                <p>A mulher compartilha sua experiência de forma segura e acolhedora.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon"><i data-lucide="shield-check"></i></div>
+                <h3>Informação</h3>
+                <p>A plataforma orienta sobre direitos garantidos por lei.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon"><i data-lucide="users"></i></div>
+                <h3>Conscientização</h3>
+                <p>Os relatos ajudam outras mulheres a reconhecerem sinais de negligência.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon"><i data-lucide="heart-handshake"></i></div>
+                <h3>Acolhimento</h3>
+                <p>Criamos um espaço humano, seguro e respeitoso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIREITOS -->
+    <section class="direitos" id="direitos">
+        <div class="titulo-section">
+            <span class="section-tag">DIREITOS</span>
+            <h2>Direitos fundamentais da gestante</h2>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <i data-lucide="shield-check"></i>
+                <h3>Direito à anestesia</h3>
+                <p>A mulher tem direito ao alívio da dor quando houver indicação clínica adequada.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="users"></i>
+                <h3>Acompanhante</h3>
+                <p>Lei Federal nº 11.108/2005 garante acompanhante durante o parto.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="info"></i>
+                <h3>Consentimento</h3>
+                <p>Nenhum procedimento deve ser realizado sem autorização da paciente.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="baby"></i>
+                <h3>Contato com o bebê</h3>
+                <p>A mãe tem direito ao contato imediato com o recém-nascido.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="heart-pulse"></i>
+                <h3>Atendimento humanizado</h3>
+                <p>A paciente deve ser tratada com dignidade, respeito e cuidado.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="lock"></i>
+                <h3>Privacidade</h3>
+                <p>Toda mulher deve ter sua privacidade preservada durante o atendimento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="titulo-section">
+            <span class="section-tag">FAQ</span>
+            <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="faq-container">
+            <details>
+                <summary>Meu relato é anônimo?</summary>
+                <p>Sim. O Partum não exibe suas informações pessoais publicamente.</p>
+            </details>
+            <details>
+                <summary>O que é violência obstétrica?</summary>
+                <p>São práticas abusivas, humilhações, negligências ou procedimentos sem consentimento durante a gestação ou parto.</p>
+            </details>
+            <details>
+                <summary>Como os relatos ajudam outras mulheres?</summary>
+                <p>Os relatos conscientizam futuras mães e ajudam a identificar padrões de atendimento nas instituições de saúde.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="cta-box">
+            <h2>Você não está sozinha.</h2>
+            <p>Buscar informação e compartilhar experiências também é uma forma de proteger outras mulheres.</p>
+            <button type="button" class="btn-relato" onclick="abrirModal('modalDenuncia')">Compartilhar relato</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Partum</h3>
+        <p>Tecnologia, acolhimento e conscientização a serviço da dignidade obstétrica.</p>
+        <div class="footer-links">
+            <a href="#">Privacidade</a>
+            <a href="#">Termos</a>
+            <a href="#">Contato</a>
+        </div>
+    </footer>
+
+    <div class="chat-widget">
+        <i data-lucide="message-circle"></i>
+    </div>
+
+    <!-- MODAL LOGIN -->
+    <div id="modalLogin" class="modal modal-login" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="tituloLogin">
+            <button type="button" class="close" onclick="fecharModal('modalLogin')" aria-label="Fechar">&times;</button>
+            <div class="auth-header">
+                <span class="section-tag">ACESSAR CONTA</span>
+                <h3 id="tituloLogin">Bem-vinda de volta</h3>
+                <p>Entre para acompanhar seus relatos e utilizar os recursos do Partum.</p>
+            </div>
+            <form id="formLogin">
+                <div class="form-group">
+                    <label for="loginEmail">E-mail</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Seu e-mail" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginSenha">Senha</label>
+                    <input type="password" id="loginSenha" name="senha" placeholder="Sua senha" autocomplete="current-password" required>
+                </div>
+                <div id="loginMensagem" class="form-mensagem"></div>
+                <button type="submit" class="btn-relato auth-button">Entrar</button>
+            </form>
+            <div class="auth-switch">
+                <span>Ainda não possui uma conta?</span>
+                <button type="button" onclick="trocarModal('modalLogin', 'modalCadastro')">Cadastre-se</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL CADASTRO (Ajustado com o campo de Nome Completo) -->
+    <div id="modalCadastro" class="modal modal-cadastro" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="tituloCadastro">
+            <button type="button" class="close" onclick="fecharModal('modalCadastro')" aria-label="Fechar">&times;</button>
+            <div class="auth-header">
+                <span class="section-tag">CRIAR CONTA</span>
+                <h3 id="tituloCadastro">Crie sua conta</h3>
+                <p>Cadastre-se para acessar os recursos do Partum e acompanhar seus relatos.</p>
+            </div>
+            <form id="formCadastro">
+                <div class="form-group">
+                    <label for="cadastroNome">Nome Completo</label>
+                    <input type="text" id="cadastroNome" name="nome_completo" placeholder="Seu nome completo" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="cadastroEmail">E-mail</label>
+                    <input type="email" id="cadastroEmail" name="email" placeholder="Seu e-mail" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="cadastroSenha">Senha</label>
+                    <input type="password" id="cadastroSenha" name="senha" placeholder="Crie uma senha" autocomplete="new-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="cadastroConfirmarSenha">Confirmar senha</label>
+                    <input type="password" id="cadastroConfirmarSenha" name="confirmar_senha" placeholder="Digite a senha novamente" autocomplete="new-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="cadastroRaca">Raça / Etnia (Para estatísticas de equidade)</label>
+                    <select id="cadastroRaca" name="raca_etnia" required>
+                        <option value="">Selecione</option>
+                        <option value="preta">Preta</option>
+                        <option value="parda">Parda</option>
+                        <option value="branca">Branca</option>
+                        <option value="indigena">Indígena</option>
+                        <option value="amarela">Amarela</option>
+                        <option value="nao_declarado">Prefiro não informar</option>
+                    </select>
+                </div>
+                <div id="cadastroMensagem" class="form-mensagem"></div>
+                <div class="auth-privacy">
+                    <i data-lucide="shield-check"></i>
+                    <p>Seus dados serão tratados de forma segura e utilizados apenas para as funcionalidades necessárias da plataforma.</p>
+                </div>
+                <button type="submit" class="btn-relato auth-button">Criar conta</button>
+            </form>
+            <div class="auth-switch">
+                <span>Já possui uma conta?</span>
+                <button type="button" onclick="trocarModal('modalCadastro', 'modalLogin')">Entrar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MODAL DENÚNCIA (Com suporte a upload de evidências e novos campos) -->
+    <div id="modalDenuncia" class="modal modal-denuncia" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="tituloDenuncia">
+            <button type="button" class="close" onclick="fecharModal('modalDenuncia')" aria-label="Fechar">&times;</button>
+            <div class="auth-header">
+                <span class="section-tag">RELATO</span>
+                <h3 id="tituloDenuncia">Compartilhe sua experiência</h3>
+                <p>Conte o que aconteceu. Seu relato poderá contribuir para a conscientização de outras mulheres.</p>
+            </div>
+            <form id="formDenuncia" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="assunto">Assunto Principal</label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Ex: Negligência médica / Ausência de anestesia" required>
+                </div>
+                <div class="form-group">
+                    <label for="cidade">Cidade / Estado</label>
+                    <input type="text" id="cidade" name="cidade_estado" placeholder="Ex.: Santo André - SP" required>
+                </div>
+                <div class="form-group">
+                    <label for="hospital">Hospital / Unidade de Saúde</label>
+                    <input type="text" id="hospital" name="hospital" placeholder="Nome da instituição de saúde">
+                </div>
+                <div class="form-group">
+                    <label for="dataOcorrido">Data do ocorrido</label>
+                    <input type="date" id="dataOcorrido" name="data_ocorrido" required>
+                </div>
+                <div class="form-group">
+                    <label for="anestesia">Houve acesso à anestesia?</label>
+                    <select id="anestesia" name="anestesia" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="sim">Sim</option>
+                        <option value="nao">Não</option>
+                        <option value="negada">Foi negada</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="descricao">Conte sua experiência</label>
+                    <textarea id="descricao" name="descricao" rows="5" placeholder="Descreva detalhadamente o que aconteceu..." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="evidencias">Anexar evidências / documentos (Opcional)</label>
+                    <input type="file" id="evidencias" name="evidencias[]" multiple accept="image/*,.pdf,.doc,.docx">
+                </div>
+                <div class="form-group">
+                    <label for="anestesia">Situação sobre a Anestesia</label>
+                    <select id="anestesia" name="acesso_anestesia" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="aplicada_corretamente">Foi aplicada corretamente</option>
+                        <option value="solicitada_e_negada">Solicitei, mas foi negada</option>
+                        <option value="nao_oferecida">Não foi nem informada/oferecida</option>
+                        <option value="dosagem_inadequada">Foi aplicada, mas em dosagem/momento inadequado</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="justificativa">Justificativa alegada pela equipe (opcional)</label>
+                    <input type="text" id="justificativa" name="justificativa_medica" placeholder="Ex: 'Não dá mais tempo', 'Você aguenta'">
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="violencia_verbal_ou_racial" value="1">
+                        Houve comentários preconceituosos ou minimização da sua dor?
+                    </label>
+                </div>
+                <div id="denunciaMensagem" class="form-mensagem"></div>
+                <div class="auth-privacy">
+                    <i data-lucide="lock"></i>
+                    <p>O relato será tratado de acordo com as regras de privacidade e segurança da plataforma.</p>
+                </div>
+                <button type="submit" class="btn-relato auth-button">Enviar relato</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOCAL -->
+    <script src="../static/js/style.js"></script>
+    <script src="../static/js/entrada.js"></script>
+    <script src="../static/js/login.js"></script>
+    <script src="../static/js/cadastro.js"></script>
+    <script src="../static/js/denuncia.js"></script>
+
+    <script>
+        // Inicializar ícones da biblioteca Lucide
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

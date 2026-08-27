@@ -1,0 +1,52 @@
+/* =========================================================
+   ENTRADA / HERO
+========================================================= */
+
+.hero-content {
+    animation: entradaSuave 0.8s ease;
+}
+
+
+@keyframes entradaSuave {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   TAG
+========================================================= */
+
+.tag {
+    transition: 0.3s ease;
+}
+
+
+.tag:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   BOTÕES DA ENTRADA
+========================================================= */
+
+.botoes button {
+    min-width: 170px;
+}
+
+
+.btn-relato:active,
+.btn-direitos:active,
+.btn-login:active {
+    transform: scale(0.97);
+}
